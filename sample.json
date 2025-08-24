@@ -1,0 +1,4 @@
+{
+  "vehicle_a": { "year": 2018, "make": "Honda",  "model": "Civic",   "trim": "EX", "body_style": "Sedan" },
+  "vehicle_b": { "year": 2018, "make": "Toyota", "model": "Corolla", "trim": "SE", "body_style": "Sedan" }
+}
